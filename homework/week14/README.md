@@ -1,4 +1,4 @@
-### 演算法與計算理論第 14 週作業：
+### 演算法第 14 週作業：
 * 使用gemini
 * gemini對話內容:https://share.gemini.google/BxmLWLq6cLRx
 
