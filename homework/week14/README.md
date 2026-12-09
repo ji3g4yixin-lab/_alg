@@ -113,4 +113,6 @@ $$\text{churchIf} \equiv \lambda b.\ \lambda x.\ \lambda y.\ b\ x\ y$$
 
 消除第二個參數並收斂至 $t$：
 執行最後一次單步 redex，丟棄第二個參數 $u$，精確還原為目標項次 $t$，完成證明。
-#### 2. [重做 Lambda Calculus](./LambdaCalculus.lean)
+#### 2. 建立 Hilbert 幾何學之基礎的公理和定理 (難）
+
+#### 3. 參考 https://github.com/ccc-lean/leanai 做其中一個子專案
