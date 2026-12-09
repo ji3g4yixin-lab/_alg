@@ -12,13 +12,13 @@
 在傳統具名語法中（例如 $\lambda x.\ \lambda y.\ x$），結構相同但綁定變數名稱不同的項次（如 $\lambda a.\ \lambda b.\ a$）在語法樹上並不相等，必須額外定義 $\alpha$-等價（$\alpha$-equivalence）關係。
 
 為消除變數命名帶來的冗餘與歧義，本專案採用 De Bruijn 索引（De Bruijn Indices），以自然數表示變數距離其綁定 $\lambda$ 的層數（0 代表最內層）：
-
+```text
 inductive Term : Type where
   | var : Nat → Term          -- 索引為 n 的變數（綁定距離或自由變數）
   | app : Term → Term → Term  -- 函數應用 (t u)
   | lam : Term → Term         -- 函數抽象 λ. t（省略變數名稱）
   deriving Repr, DecidableEq
-
+```
 
 經典項次對照表：
 
@@ -71,11 +71,11 @@ lamB：若 $t \rightarrow_\beta t'$，則 $(\lambda.\ t) \rightarrow_\beta (\lam
 2. 多步歸約閉包（MultiStep / ⇒*）
 
 透過定義任意二元關係 R 的自反遞移閉包（Reflexive-Transitive Closure），建立多步推導能力：
-
+```text
 inductive MultiStep (R : Term → Term → Prop) : Term → Term → Prop where
   | refl (t : Term) : MultiStep R t t
   | step {t u v : Term} : R t u → MultiStep R u v → MultiStep R t v
-
+```
 
 並針對 ⇒* 證明了三個關鍵結構組合引理（Structural Combinators），使高階項次的證明得以模組化拆解：
 
