@@ -1,7 +1,7 @@
 第幾週 | 習題內容 | 有上課且準時繳交 | 補交 | 附上請假證明 | 作業連結 
 -----|--------|-----|-----|-----|-----
 11 | 蒙地卡羅隨機法 | 是 ||| [HW11](https://github.com/ji3g4yixin-lab/_alg/blob/main/homework/week11/README.md)
-12 | 解說本週上課的計算理論內容 | 是 ||| [HW12](./week12/README.md)
-13 | 用 AI 和 minilib ，學習 lean 數學證明 | 是 ||| [HW13](./week13/README.md)
-14 | 用 lean 做一個專案 | 是 ||| [HW14](./week14/README.md)
+12 | 解說本週上課的計算理論內容 | 是 ||| [HW12](https://github.com/ji3g4yixin-lab/_alg/blob/main/homework/week12/README.md)
+13 | 用 AI 和 minilib ，學習 lean 數學證明 | 是 ||| [HW13](https://github.com/ji3g4yixin-lab/_alg/blob/main/homework/week13/README.md)
+14 | 用 lean 做一個專案 | 是 ||| [HW14](https://github.com/ji3g4yixin-lab/_alg/blob/main/homework/week14/README.md)
 
